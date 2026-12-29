@@ -1,0 +1,88 @@
+site_name: my.iht help
+site_description: How to use my.iht and how to connect your own tools to it.
+site_url: https://interhousedev.github.io/iht-community/
+repo_url: https://github.com/interhousedev/iht-community
+repo_name: interhousedev/iht-community
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+plugins:
+  - search
+
+hooks:
+  - hooks/drafts.py
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+validation:
+  anchors: warn
+
+nav:
+  - Home: index.md
+  - Using IHT:
+      - guide/index.md
+      - Students:
+          - First sign-in: guide/students/first-sign-in.md
+          - Home: guide/students/home.md
+          - Marks and averages: guide/students/marks.md
+          - Timetable: guide/students/timetable.md
+          - Homework: guide/students/homework.md
+          - Absences and excuses: guide/students/absences.md
+          - Medals: guide/students/medals.md
+          - Clubs and activities: guide/students/clubs.md
+          - Certificates: guide/students/certificates.md
+          - Files: guide/students/files.md
+          - Notebooks and flashcards: guide/students/notebooks.md
+          - Courses: guide/students/courses.md
+          - Library: guide/students/library.md
+          - Admission cabinet: guide/students/admission.md
+          - Telegram bot: guide/students/telegram.md
+          - Notifications: guide/students/notifications.md
+          - Privacy and your data: guide/students/privacy.md
+          - Account security: guide/students/security.md
+      - Teachers:
+          - "Lessons: attendance and marks": guide/teachers/lessons.md
+          - Homework: guide/teachers/homework.md
+          - My group: guide/teachers/group.md
+          - Question bank and AI tools: guide/teachers/question-bank.md
+      - Parents: guide/parents.md
+      - Connect an AI:
+          - How it works: guide/ai/index.md
+          - ChatGPT: guide/ai/chatgpt.md
+          - Claude: guide/ai/claude.md
+          - Other MCP apps: guide/ai/other-clients.md
+      - FAQ and who to ask: guide/faq.md
+  - For developers:
+      - developers/index.md
+      - Authentication: developers/authentication.md
+      - API guide: developers/api.md
+      - API reference:
+          - developers/reference/index.md
+          - Marks, timetable, homework: developers/reference/school.md
+          - Library and flash cards: developers/reference/study.md
+          - Account and files: developers/reference/account.md
+          - Public routes: developers/reference/public.md
+      - MCP:
+          - developers/mcp/index.md
+          - Tools for students: developers/mcp/students.md
+          - Tools for teachers: developers/mcp/teachers.md
+      - Telegram, devices, courses: developers/integrations.md
+      - Recipes: developers/recipes.md
+      - Changes: developers/changes.md
