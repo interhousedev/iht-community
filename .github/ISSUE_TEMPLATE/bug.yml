@@ -1,0 +1,41 @@
+name: Bug
+description: Something does not work.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not include passwords, codes, tokens, student names, marks, or screenshots with personal data. This page is public and many of our users are minors.** Posted something by mistake? Write to https://t.me/ihtsupport and we will delete it.
+        A security problem? Do not post it here. See SECURITY.md.
+  - type: dropdown
+    attributes:
+      label: Where
+      options: [my.iht, lms.iht, library.iht, admission.iht, IHT ID, Telegram bot, API, MCP, Other]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to repeat
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Device and browser
+    validations:
+      required: false
+  - type: checkboxes
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed all passwords, tokens, names, marks and other personal data, also from screenshots.
+          required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or how-to
+    url: https://github.com/interhousedev/iht-community/discussions
+    about: Ask in Discussions. It is public, so keep personal data out.
+  - name: Help with your account
+    url: https://t.me/ihtsupport
+    about: Write to IHT support on Telegram.
+  - name: Security problem
+    url: https://github.com/interhousedev/iht-community/security/advisories/new
+    about: Report it privately. Never in a public issue.

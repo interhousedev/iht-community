@@ -1,0 +1,25 @@
+name: Idea
+description: Suggest something new or better.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not include passwords, codes, tokens, student names, marks, or screenshots with personal data. This page is public and many of our users are minors.** Posted something by mistake? Write to https://t.me/ihtsupport and we will delete it.
+        A security problem? Do not post it here. See SECURITY.md.
+  - type: textarea
+    attributes:
+      label: What is hard today
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What would help
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed all passwords, tokens, names, marks and other personal data, also from screenshots.
+          required: true
